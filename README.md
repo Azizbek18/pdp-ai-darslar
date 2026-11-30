@@ -14,6 +14,7 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 | 1-oy, 8-dars: CNN — kompyuter rasmni qanday «ko’radi»? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/1-oy/08-dars/amaliyot.ipynb) |
 | 1-oy, 9-dars: Transfer learning — tayyor «ko’z»ni o’z rasmlaringizga o’rgatamiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/1-oy/09-dars/amaliyot.ipynb) |
 | 1-oy, 10-dars: Modelni baholash — «87%» nimani yashirayapti? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/1-oy/10-dars/amaliyot.ipynb) |
+| 2-oy, 1-dars: Tokenizatsiya — kompyuter matnni qanday o’qiydi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/01-dars/amaliyot.ipynb) |
 | Diagnostika — amaliy topshiriq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/diagnostika/amaliy.ipynb) |
 
 ## Qanday ishlanadi
@@ -26,3 +27,6 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 
 Qo'lyozma raqamlar: E. Alpaydin, C. Kaynak, “Optical Recognition of Handwritten Digits”,
 UCI Machine Learning Repository, 1998 (CC BY 4.0). Notebook ularni `sklearn.datasets.load_digits` orqali yuklaydi.
+
+O‘zbekcha matn (`2-oy/01-dars/matn.txt`): o‘zbekcha Vikipediya maqolalari, CC BY-SA 4.0.
+Maqolalar ro‘yxati va o‘zgartirishlar: [manba.md](2-oy/01-dars/manba.md).
