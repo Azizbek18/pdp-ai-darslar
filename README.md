@@ -16,6 +16,7 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 | 1-oy, 10-dars: Modelni baholash — «87%» nimani yashirayapti? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/1-oy/10-dars/amaliyot.ipynb) |
 | 2-oy, 1-dars: Tokenizatsiya — kompyuter matnni qanday o’qiydi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/01-dars/amaliyot.ipynb) |
 | 2-oy, 2-dars: Birinchi til modeli — yangi o’zbekcha ismlar o’ylab topamiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/02-dars/amaliyot.ipynb) |
+| 2-oy, 3-dars: Embedding — ma’no sonlar fazosida | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/03-dars/amaliyot.ipynb) |
 | Diagnostika — amaliy topshiriq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/diagnostika/amaliy.ipynb) |
 
 ## Qanday ishlanadi
@@ -33,3 +34,6 @@ O‘zbekcha matn (`2-oy/01-dars/matn.txt`): o‘zbekcha Vikipediya maqolalari, C
 Maqolalar ro‘yxati va o‘zgartirishlar: [manba.md](2-oy/01-dars/manba.md).
 
 O‘zbek ismlari (`2-oy/02-dars/ismlar.txt`): kursning o‘zi tuzgan tanlama ro‘yxat, rasmiy statistika emas: [manba.md](2-oy/02-dars/manba.md).
+
+50 ta o‘zbekcha gap (`2-oy/03-dars/gaplar.txt`): kursning o‘zi tuzgan to‘plam: [manba.md](2-oy/03-dars/manba.md).
+So‘z vektorlari: GloVe (Stanford, PDDL). Gap embedding modeli: `intfloat/multilingual-e5-small` (MIT).
