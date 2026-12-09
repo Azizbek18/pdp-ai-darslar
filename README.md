@@ -18,6 +18,7 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 | 2-oy, 2-dars: Birinchi til modeli — yangi o’zbekcha ismlar o’ylab topamiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/02-dars/amaliyot.ipynb) |
 | 2-oy, 3-dars: Embedding — ma’no sonlar fazosida | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/03-dars/amaliyot.ipynb) |
 | 2-oy, 4-dars: Attention — model qayerga «qaraydi»? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/04-dars/amaliyot.ipynb) |
+| 2-oy, 5-dars: Transformer va GPT — «bino» qaramiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/05-dars/amaliyot.ipynb) |
 | Diagnostika — amaliy topshiriq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/diagnostika/amaliy.ipynb) |
 
 ## Qanday ishlanadi
