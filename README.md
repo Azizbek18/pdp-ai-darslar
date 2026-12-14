@@ -20,6 +20,7 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 | 2-oy, 4-dars: Attention — model qayerga «qaraydi»? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/04-dars/amaliyot.ipynb) |
 | 2-oy, 5-dars: Transformer va GPT — «bino» qaramiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/05-dars/amaliyot.ipynb) |
 | 2-oy, 6-dars: O’z GPT’imizni o’qitamiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/06-dars/amaliyot.ipynb) |
+| 2-oy, 7-dars: Haqiqiy LLM qanday yaratiladi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/07-dars/amaliyot.ipynb) |
 | Diagnostika — amaliy topshiriq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/diagnostika/amaliy.ipynb) |
 
 ## Qanday ishlanadi
@@ -43,5 +44,8 @@ So‘z vektorlari: GloVe (Stanford, PDDL). Gap embedding modeli: `intfloat/multi
 
 O‘zbekcha matn korpusi (`2-oy/06-dars/matn.txt`): o‘zbekcha Vikipediya maqolalari, CC BY-SA 4.0.
 Maqolalar ro‘yxati va o‘zgartirishlar: [manba.md](2-oy/06-dars/manba.md).
+
+7-darsdagi mini-GPT (`2-oy/07-dars/gpt_uz.pt`): 6-darsdagi Vikipediya matnida o‘qitilgan. Qwen3-0.6B modellari (Apache 2.0)
+Hugging Face’dan yuklanadi.
 
 4-darsda attention xaritasi uchun OpenAI’ning ochiq GPT-2 modeli (MIT) Hugging Face’dan yuklanadi.
