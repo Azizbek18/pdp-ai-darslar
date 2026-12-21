@@ -1,0 +1,38 @@
+text,label,tur
+"Telefon juda yoqdi, batareyasi kun bo'yi yetadi.",1,oddiy
+"Mahsulot sifatli ekan, hammaga tavsiya qilaman.",1,oddiy
+"Yetkazib berish tez bo'ldi, qadoqlash ham a'lo.",1,oddiy
+"Narxiga arziydi, rahmat sotuvchiga!",1,oddiy
+"Kiyim aynan rasmdagidek chiqdi, o'lchami ham to'g'ri keldi.",1,oddiy
+"Bir haftada buzilib qoldi, pulim behuda ketdi.",0,oddiy
+"Sifati juda yomon, hech kimga tavsiya qilmayman.",0,oddiy
+"Buyurtma ikki hafta kechikdi, hech kim javob bermadi.",0,oddiy
+"Rangi rasmdagidan butunlay boshqacha, qaytarmoqchiman.",0,oddiy
+"Qadoqi yirtilgan holda keldi, ichidagi narsa ham singan.",0,oddiy
+"Yomon emas, o'zini oqlaydi.",1,inkor
+"Narxi qimmat emas, sifati ham joyida.",1,inkor
+"Umuman yoqmadi, hech ham kutgandek emas.",0,inkor
+Bu mahsulotni tavsiya qilmagan bo'lardim.,0,inkor
+"Hech qanday kamchiligi yo'q, juda xursandman.",1,inkor
+"Ishlamay qolgani yo'q, hammasi joyida.",1,inkor
+"Sifati yaxshi, lekin yetkazib berish juda sekin bo'ldi.",1,aralash
+"Dizayni chiroyli, ammo ikki kunda tugmasi tushib ketdi.",0,aralash
+"Narxi qimmatroq, lekin baribir olganimdan pushaymon emasman.",1,aralash
+"Mahsulot yaxshi edi, afsuski sotuvchi muomalasi yomon.",0,aralash
+"Voy, qanday ajoyib, bir kunda sinib qoldi!",0,kinoya
+"Ha albatta, «original» ekan, ikkinchi kuni rangi o'chdi.",0,kinoya
+"Zo'r xizmat, faqat buyurtmani bir oy kutdim xolos.",0,kinoya
+zor narsa ekan raxmat,1,so'zlashuv
+juda yoqdi tavsiya qilaman,1,so'zlashuv
+ishlamayapti brak keldi,0,so'zlashuv
+puliga arzimaydi tufta,0,so'zlashuv
+kachestvasi yaxshi ekan,1,so'zlashuv
+"vozvrat qilaman, sifati past",0,so'zlashuv
+"Жуда яхши маҳсулот, тавсия қиламан.",1,kirill
+"Сифати ёмон, пулим куйди.",0,kirill
+"Тез етказиб беришди, раҳмат!",1,kirill
+"Ишламайди, қайтариб беринг.",0,kirill
+"Очень хороший товар, рекомендую!",1,rus
+"Ужасное качество, не берите.",0,rus
+"Great quality, fast delivery.",1,ingliz
+"Broke after two days, do not buy.",0,ingliz

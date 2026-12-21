@@ -21,6 +21,8 @@ Darsdagi notebooklar. Tugmani bosing — notebook Google Colab'da ochiladi.
 | 2-oy, 5-dars: Transformer va GPT — «bino» qaramiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/05-dars/amaliyot.ipynb) |
 | 2-oy, 6-dars: O’z GPT’imizni o’qitamiz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/06-dars/amaliyot.ipynb) |
 | 2-oy, 7-dars: Haqiqiy LLM qanday yaratiladi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/07-dars/amaliyot.ipynb) |
+| 2-oy, 8-dars: Hugging Face va ochiq modellar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/08-dars/amaliyot.ipynb) |
+| 2-oy, 9-dars: Fine-tuning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/2-oy/09-dars/amaliyot.ipynb) |
 | Diagnostika — amaliy topshiriq | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Azizbek18/pdp-ai-darslar/blob/main/diagnostika/amaliy.ipynb) |
 
 ## Qanday ishlanadi
